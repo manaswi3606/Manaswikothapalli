@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kothapalli Manaswi - Resume</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Merriweather:wght@700&display=swap');
+:root{
+--header:#1e293b;
+--white:#fff;
+--accent:#3b82f6;
+--accent2:#0284c7;
+--text:#334155;
+--light:#64748b;
+--page:#e2e8f0;
+--border:#cbd5e1;
+--table:#f1f5f9;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:'Roboto',sans-serif;
+background:var(--page);
+color:var(--text);
+font-size:13.5px;
+line-height:1.6;
+display:flex;
+justify-content:center;
+padding:40px 20px;
+}
+.resume-document{
+width:210mm;
+min-height:297mm;
+background:#fff;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+.header-section{
+display:flex;
+align-items:center;
+background:var(--header);
+color:var(--white);
+padding:35px 20mm;
+border-bottom:5px solid var(--accent);
+margin-bottom:25px;
+}
+.profile-wrapper{
+margin-right:25px;
+}
+.profile-img{
+width:160px;
+height:160px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid #fff;
+background:#fff;
+box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+.header-content h1{
+font:700 28px 'Merriweather',serif;
+letter-spacing:1.5px;
+text-transform:uppercase;
+margin-bottom:5px;
+}
+.header-content h2{
+font-size:15px;
+font-weight:500;
+color:#93c5fd;
+margin-bottom:10px;
+}
+.contact-info{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+font-size:12.5px;
+}
+.contact-info span{
+display:flex;
+align-items:center;
+gap:6px;
+}
+.contact-info a{
+color:#e2e8f0;
+text-decoration:none;
+}
+.contact-info a:hover{
+color:#bae6fd;
+text-decoration:underline;
+}
+.content-wrapper{
+padding:0 20mm 15mm;
+}
+.section{
+margin-bottom:24px;
+}
+.section-title{
+display:flex;
+align-items:center;
+font-size:16px;
+font-weight:700;
+letter-spacing:1px;
+text-transform:uppercase;
+color:var(--header);
+border-bottom:2px solid var(--border);
+padding-bottom:6px;
+margin-bottom:14px;
+}
+.section-title::before{
+content:"";
+width:8px;
+height:18px;
+background:var(--accent);
+margin-right:10px;
+border-radius:2px;
+}
+.summary-text{
+text-align:justify;
+}
+.table-clean{
+width:100%;
+border-collapse:collapse;
+margin-top:5px;
+}
+.table-clean th{
+background:var(--table);
+color:var(--header);
+padding:10px 12px;
+border:1px solid var(--border);
+text-align:left;
+}
+.table-clean td{
+padding:12px;
+border:1px solid var(--border);
+vertical-align:top;
+}
+.table-clean td:last-child{
+font-weight:700;
+background:#f8fafc;
+color:var(--accent2);
+}
+.skills-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+.skill-group{
+background:var(--table);
+padding:12px 16px;
+border-left:4px solid var(--accent);
+border-radius:0 6px 6px 0;
+}
+.skill-group-title{
+font-size:13px;
+font-weight:700;
+text-transform:uppercase;
+color:var(--header);
+margin-bottom:6px;
+}
+.bullet-list{
+list-style:none;
+padding-left:5px;
+}
+.bullet-list li{
+position:relative;
+padding-left:22px;
+margin-bottom:8px;
+}
+.bullet-list li::before{
+content:"■";
+position:absolute;
+left:0;
+top:2px;
+color:var(--accent);
+font-size:10px;
+}
+.normal-text-row{
+line-height:1.8;
+}
+.footer{
+text-align:center;
+margin-top:20px;
+padding-top:15px;
+border-top:1px solid var(--border);
+font-size:12px;
+color:var(--light);
+}
+@media print{
+@page{size:A4;margin:0;}
+body{background:#fff;padding:0;}
+.resume-document{width:100%;box-shadow:none;}
+.header-section,.table-clean th,.skill-group,.table-clean td:last-child{
+-webkit-print-color-adjust:exact;
+print-color-adjust:exact;
+}
+.header-section{
+background:#1e293b!important;
+color:#fff!important;
+padding:20px 20mm;
+}
+.contact-info a{
+color:#fff!important;
+text-decoration:none;
+}
+}
+@media(max-width:768px){
+.resume-document{width:100%;}
+.header-section{
+flex-direction:column;
+text-align:center;
+padding:25px 20px;
+}
+.profile-wrapper{
+margin:0 0 15px;
+}
+.contact-info{
+justify-content:center;
+}
+.content-wrapper{
+padding:20px;
+}
+.skills-container{
+grid-template-columns:1fr;
+}
+.table-clean thead{
+display:none;
+}
+.table-clean,
+.table-clean tr,
+.table-clean th,
+.table-clean td{
+display:block;
+width:100%;
+}
+.table-clean tr{
+margin-bottom:15px;
+border:1px solid var(--border);
+}
+.table-clean td{
+border:none;
+border-bottom:1px solid #e2e8f0;
+}
+}
+</style>
+</head>
+<body>
+<div class="resume-document">
+<header class="header-section">
+<div class="profile-wrapper">
+<img src="manaswi.jpg" alt="Kothapalli Manaswi" class="profile-img">
+</div>
+<div class="header-content">
+<h1>Kothapalli Manaswi</h1>
+<h2>Computer Science & Engineering (AI & ML) Student</h2>
+<div class="contact-info">
+<span>📞 7780674172</span>
+<span>✉️ manaswikothapalli36@gmail.com</span>
+<span>💼 <strong>LinkedIn:</strong>
+<a href="https://www.linkedin.com/in/manaswi-kothapalli-759178384" target="_blank">
+Manaswi Kothapalli
+</a>
+</span>
+<span>⌨️ <strong>CodeChef:</strong>
+<a href="https://www.codechef.com/users/manaswi3606" target="_blank">
+manaswi3606
+</a>
+</span>
+<span>🐙 <strong>GitHub:</strong>
+<a href="https://github.com/manaswi3606" target="_blank">
+manaswi3606
+</a>
+</span>
+</div>
+</div>
+</header>
+<div class="content-wrapper">
+<section class="section">
+<h2 class="section-title">
+Professional Summary & Academic Profile
+</h2>
+<p class="summary-text">
+Motivated and enthusiastic Computer Science and Engineering (AI & ML) student with a strong foundation in programming, web development, and problem-solving. Currently learning programming, database management and software development through academic coursework and personal projects. Passionate about learning new technologies and building practical software applications. Seeking opportunities to enhance technical skills and contribute effectively in a professional environment.
+</p>
+</section>
+<section class="section">
+<h2 class="section-title">
+Education
+</h2>
+<table class="table-clean">
+<thead>
+<tr>
+<th>Degree / Qualification</th>
+<th>Institution</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>B.Tech (CSE - AI & ML)</strong><br>
+<span style="color:var(--light);font-size:12px;">3rd Year In Progress
+</span>
+</td>
+<td>Sasi Institute of Technology and Engineering,Tadepalligudem</td>
+<td>9.1 CGPA</td>
+</tr>
+<tr>
+<td><strong>Intermediate</strong></td>
+<td>Aditya Junior College, Danvaipeta</td>
+<td>95%</td>
+</tr>
+<tr>
+<td><strong>SSC</strong></td>
+<td>Surya Chandra E.M High School, Chinakondepudi</td>
+<td>91%</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="section">
+<h2 class="section-title">Technical Expertise</h2>
+<div class="skills-container">
+<div class="skill-group">
+<div class="skill-group-title">Programming Languages</div>
+<p>C • Java • Python • JavaScript</p>
+</div>
+<div class="skill-group">
+<div class="skill-group-title">Web Technologies</div>
+<p>HTML • CSS</p>
+</div>
+<div class="skill-group">
+<div class="skill-group-title">Tools & Environments</div>
+<p>VS Code • Git (Basic)</p>
+</div>
+<div class="skill-group">
+<div class="skill-group-title">Areas of Interest</div>
+<p>Web Development • Machine Learning • DBMS • Cloud Computing</p>
+</div>
+</div>
+</section>
+<section class="section">
+    <h2 class="section-title">Achievements & Activities</h2>
+    <ul class="bullet-list">
+        <li><strong>Certifications:</strong> Successfully completed online certification courses in C Programming.</li>
+        <li><strong>Workshops:</strong> Participated in the Gen AI and Robotics Workshop conducted by Forge Inspira.</li>
+        <li><strong>Extracurricular:</strong> Active participant in Ball Badminton.</li>
+    </ul>
+</section>
+<section class="section">
+    <h2 class="section-title">Core Strengths & Personal Details</h2>
+    <div style="margin-bottom:15px;">
+        <p class="normal-text-row">
+            <strong>Strengths:</strong>Quick Learner • Problem Solving • Team Player • Effective Communication • Time Management</p>
+    </div>
+    <div class="normal-text-row">
+        <span style="margin-right:25px;">
+            <strong>Date of Birth:</strong> 03 June 2006
+        </span>
+        <span style="margin-right:25px;">
+            <strong>Nationality:</strong> Indian
+        </span>
+        <span>
+            <strong>Languages Known:</strong>Telugu, English
+        </span>
+    </div>
+</section>
+<footer class="footer">
+    &copy; 2026 Kothapalli Manaswi | Generated for Professional Internships & Placements
+</footer>
+</div>
+</div>
+</body>
+</html>
